@@ -106,7 +106,7 @@ function header(root) {
   <a class="skip" href="#noi-dung">Đến nội dung</a>
   <header class="masthead">
     <div class="bar">
-      <div class="bar-inner">
+      <div class="bar-inner layout-wrap">
         <a class="home-pill" href="${home}">Trang chủ</a>
         <form class="search" action="${home}#ket-qua" role="search">
           <label class="visually-hidden" for="tu-khoa">Tìm bài viết</label>
@@ -124,7 +124,7 @@ function header(root) {
       </div>
     </div>
     <div class="nav">
-      <nav class="nav-inner" aria-label="Chuyên mục">
+      <nav class="nav-inner layout-wrap" aria-label="Chuyên mục">
         <details class="menu">
           <summary aria-label="Mở chuyên mục">${glyph('menu', root)}</summary>
           <div class="menu-panel">${navLinks}</div>

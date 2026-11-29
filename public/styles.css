@@ -66,6 +66,7 @@ html {
   color: var(--ink);
   background: var(--paper);
   overflow-x: clip;
+  overscroll-behavior-y: none;
   scroll-padding-block-start: calc(var(--header-height) + 14px);
 }
 
@@ -141,10 +142,7 @@ h1, h2, h3 {
 .bar { background: var(--navy); }
 
 .bar-inner {
-  max-width: var(--measure);
   min-height: 84px;
-  margin-inline: auto;
-  padding-inline: var(--gutter) calc(var(--gutter) - 7px);
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto auto;
   align-items: center;
@@ -215,10 +213,11 @@ h1, h2, h3 {
 .utilities { display: flex; align-items: center; gap: 10px; }
 
 .utilities a {
-  display: grid;
+  display: flex;
   width: 45px;
   height: 45px;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
   border-radius: 50%;
   background: var(--white);
@@ -244,13 +243,10 @@ h1, h2, h3 {
   position: relative;
   display: grid;
   grid-template-columns: 64px minmax(0, 1fr) auto;
-  max-width: var(--measure);
   min-height: 52px;
-  margin-inline: auto;
-  border-inline: 1px solid var(--indigo);
 }
 
-.menu { border-right: 1px solid var(--indigo); }
+.menu { border-inline: 1px solid var(--indigo); }
 
 .menu summary {
   display: grid;
@@ -268,9 +264,9 @@ h1, h2, h3 {
 .menu-panel {
   position: absolute;
   top: calc(100% + 8px);
-  left: 9px;
+  inset-inline-start: var(--gutter);
   display: grid;
-  width: min(290px, calc(100% - 20px));
+  width: min(290px, calc(100% - 2 * var(--gutter)));
   padding: 8px;
   border-radius: 11px;
   background: var(--glass-menu);
@@ -321,7 +317,7 @@ h1, h2, h3 {
   display: flex;
   align-items: center;
   gap: 12px;
-  border-left: 1px solid var(--indigo);
+  border-inline: 1px solid var(--indigo);
   padding-inline: 18px 22px;
   white-space: nowrap;
   font-size: .83rem;
@@ -622,7 +618,7 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 15px;
     row-gap: 7px;
-    padding: 8px var(--gutter) 9px;
+    padding-block: 8px 9px;
     align-items: center;
   }
 
@@ -641,7 +637,7 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
   .glyph--search { width: 23px; height: 23px; }
   .utilities { display: none; }
 
-  .nav-inner { grid-template-columns: 47px minmax(0, 1fr); min-height: 44px; border-inline: 0; }
+  .nav-inner { grid-template-columns: 47px minmax(0, 1fr); min-height: 44px; }
   .category-links { justify-content: flex-start; }
   .category-links a { min-height: 44px; padding-inline: 13px; }
   .menu .glyph--menu { width: 24px; height: 24px; }
