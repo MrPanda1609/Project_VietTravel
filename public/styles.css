@@ -338,31 +338,6 @@ h1, h2, h3 {
 
 .feed { min-width: 0; }
 
-.browse {
-  display: flex;
-  align-items: center;
-  gap: 29px;
-  min-height: 46px;
-  max-width: 94%;
-  margin-inline-start: -15px;
-  margin-bottom: 35px;
-  color: var(--indigo);
-  font: 500 .875rem/1.4 var(--header-font);
-}
-
-.browse .glyph { width: 46px; height: 46px; }
-
-.browse span {
-  display: flex;
-  min-height: 40px;
-  flex: 1;
-  align-items: center;
-  padding: 7px 21px;
-  border-radius: 999px;
-  background: var(--lavender);
-  transition: background var(--fast) var(--ease);
-}
-
 .entry-link { display: block; min-width: 0; }
 .entry-text { min-width: 0; }
 
@@ -622,7 +597,6 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
   .home-pill:hover, .utilities a:hover { background: var(--soft-lavender); }
   .utilities a:hover { transform: translateY(-2px); }
   .menu summary:hover, .menu-panel a:hover, .category-links a:hover { background: var(--soft-lavender); }
-  .browse:hover span { background: var(--soft-lavender); }
   .entry-link:hover .entry-media img { transform: scale(1.026); }
   .entry-link:hover .entry-title, .back-link:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 }
@@ -673,9 +647,6 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
   .menu .glyph--menu { width: 24px; height: 24px; }
 
   .magazine { padding-top: 20px; }
-  .browse { max-width: 100%; margin: 0 0 19px; gap: 11px; font-size: .79rem; }
-  .browse .glyph { width: 34px; height: 34px; }
-  .browse span { min-height: 40px; padding-inline: 12px; }
   .featured { margin-bottom: 19px; padding-bottom: 16px; }
   .entry-link--hero .entry-media { border-radius: 11px; }
   .entry-link--hero .entry-text { padding-top: 17px; }

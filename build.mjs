@@ -183,9 +183,6 @@ const home = page({
   <div data-home>
     <div class="magazine layout-wrap">
       <div class="feed">
-        <a class="browse" href="#bai-viet">
-          ${glyph('avatar', '')}<span>Khám phá các bài viết…</span>
-        </a>
         <article class="featured">${entry(featured[0], 'hero')}</article>
         <section id="bai-viet" class="story-list" aria-label="Bài viết">
           ${storyRows.map(article => '<article>' + entry(article, 'row') + '</article>').join('')}
