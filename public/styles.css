@@ -143,6 +143,7 @@ h1, h2, h3 {
 
 .bar-inner {
   min-height: 84px;
+  padding-inline: clamp(12px, 2vw, 28px);
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto auto;
   align-items: center;
@@ -225,7 +226,13 @@ h1, h2, h3 {
   transition: background var(--fast) var(--ease), transform var(--short) var(--ease);
 }
 
-.utilities .glyph--pin { width: 49px; height: 49px; max-width: none; }
+.utilities .glyph--pin {
+  width: 49px;
+  height: 49px;
+  max-width: none;
+  clip-path: circle(33%);
+  mix-blend-mode: multiply;
+}
 .wordmark { display: block; width: 147px; margin-left: 13px; }
 .wordmark img { width: 100%; height: auto; }
 
@@ -246,7 +253,7 @@ h1, h2, h3 {
   min-height: 52px;
 }
 
-.menu { border-inline: 1px solid var(--indigo); }
+.menu { border-inline-end: 1px solid var(--indigo); }
 
 .menu summary {
   display: grid;
@@ -264,9 +271,9 @@ h1, h2, h3 {
 .menu-panel {
   position: absolute;
   top: calc(100% + 8px);
-  inset-inline-start: var(--gutter);
+  inset-inline-start: 8px;
   display: grid;
-  width: min(290px, calc(100% - 2 * var(--gutter)));
+  width: min(290px, calc(100% - 16px));
   padding: 8px;
   border-radius: 11px;
   background: var(--glass-menu);
@@ -317,7 +324,7 @@ h1, h2, h3 {
   display: flex;
   align-items: center;
   gap: 12px;
-  border-inline: 1px solid var(--indigo);
+  border-inline-start: 1px solid var(--indigo);
   padding-inline: 18px 22px;
   white-space: nowrap;
   font-size: .83rem;
