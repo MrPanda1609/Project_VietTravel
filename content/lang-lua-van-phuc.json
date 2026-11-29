@@ -1,0 +1,19 @@
+{
+  "title": "Làng lụa: Vạn Phúc Hà Đông",
+  "section": "stories",
+  "order": 2,
+  "trend": 1,
+  "topics": ["diem-den", "truyen-thong"],
+  "category": "Hà Nội | Làng nghề",
+  "summary": "Ở Vạn Phúc, những dải lụa giăng trên lối đi dẫn vào làng. Sau cổng là các cửa hàng và xưởng dệt, nơi có thể nhìn gần hơn vào sợi tơ, hoa văn và cách người thợ tạo nên một tấm lụa.",
+  "cover": {"file": "mai-vai-van-phuc.webp", "alt": "Những dải vải màu xanh giăng dưới mái có đèn vàng", "caption": "Những dải vải xanh treo phía trên lối đi.", "width": 1600, "height": 900},
+  "body": [
+    {"p": "Vạn Phúc nằm ở Hà Đông, Hà Nội. Làng gắn với nghề dệt lụa lâu đời và với truyền thuyết về bà Ả Lã Thị Nương, người được dân làng thờ như tổ nghề. Ngày nay, lụa xuất hiện từ lối vào làng đến những quầy hàng mở dọc phố."},
+    {"heading": "Nhìn lụa dưới ánh sáng"},
+    {"p": "Thử nghiêng một tấm lụa dưới ánh sáng: phần gấm bắt sáng khác phần nền, còn ở vải trơn, từng nếp gấp làm màu đậm nhạt đi. Nếu xưởng mở cửa, ghé xem khung dệt để thấy hoa văn hiện lên khi những sợi ngang đan qua hàng sợi dọc."},
+    {"image": {"file": "cong-lang-van-phuc.webp", "alt": "Cổng làng Vạn Phúc bên dãy vải xanh", "caption": "Lối qua cổng làng Vạn Phúc.", "width": 1473, "height": 942}},
+    {"p": "Từ cổng làng, có thể đi bộ qua vài cửa hàng trước khi chọn chỗ dừng lâu hơn. Khi hỏi về một tấm vải, tên chất liệu, kiểu dệt và cách giặt là ba thông tin giúp phân biệt các món có màu sắc gần giống nhau."}
+  ],
+  "sources": [{"label": "Cục Du lịch Quốc gia Việt Nam · Các làng lụa cổ truyền", "url": "https://vietnam.travel/vi/things-to-do/wander-ancient-traditional-silk-villages-vietnam/"}],
+  "related": ["sac-cham", "du-lich-lang-nghe"]
+}

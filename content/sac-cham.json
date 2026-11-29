@@ -1,0 +1,18 @@
+{
+  "title": "Sắc chàm: “Hồn xanh của núi rừng”",
+  "section": "featured",
+  "order": 1,
+  "topics": ["dong-chay", "truyen-thong"],
+  "category": "Văn hóa bản địa | Nghề thủ công truyền thống",
+  "summary": "Có những sắc màu không chỉ được tạo nên từ thiên nhiên, mà còn được lưu giữ bằng ký ức và đôi bàn tay con người. Giữa đại ngàn xanh thẳm, sắc chàm hiện diện như một dấu ấn văn hóa bền bỉ, mang theo câu chuyện về đất, cây cỏ và những thế hệ người vùng cao.",
+  "cover": {"file": "sac-cham.webp", "alt": "Ba phụ nữ ngồi bên những tấm vải nhuộm chàm", "caption": "Những tấm vải chàm được giũ và phơi ngoài trời.", "width": 1403, "height": 871},
+  "body": [
+    {"p": "Trên những tấm vải phơi ngoài sân, màu chàm thay đổi theo chỗ đón nắng và chỗ còn ẩm. Mép vải đậm hơn, đường gấp ánh xanh. Những khác biệt nhỏ ấy hiện lên rõ nhất khi nhiều tấm vải được treo cạnh nhau."},
+    {"heading": "Từ mẻ nhuộm đến tấm áo"},
+    {"p": "Người thợ nhúng vải vào nước nhuộm, lấy ra và để vải tiếp xúc với không khí. Họ có thể lặp lại thao tác để màu đậm dần. Việc giũ và trải vải giúp người thợ nhìn được màu ở những chỗ dễ bị gấp hoặc chồng lên nhau."},
+    {"image": {"file": "van-cham-phoi.webp", "alt": "Một phụ nữ người Mông thu những tấm vải đã phơi", "caption": "Một phụ nữ người Mông thu vải sau khi phơi ở miền Bắc Việt Nam.", "width": 1306, "height": 910, "credit": {"author": "Brian Snelson", "url": "https://commons.wikimedia.org/wiki/File:Black_Hmong_woman_collecting_dried_dyed_material,_North_Vietnam_-_Flickr_-_exfordy.jpg", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "changes": "Nén WebP"}}},
+    {"p": "Trong trang phục của một số nhóm người Mông ở miền Bắc, vải chàm làm nền cho đường thêu và các họa tiết. Nhìn gần một chiếc áo, có thể thấy màu xanh đổi theo nếp gấp và ánh sáng, ngay cả trên những mảng vải tưởng như cùng một màu."}
+  ],
+  "sources": [{"label": "Cục Du lịch Quốc gia Việt Nam · Trang phục truyền thống", "url": "https://vietnam.travel/things-to-do/vietnam-traditional-dress-ethnic-groups/"}],
+  "related": ["lang-lua-van-phuc", "giay-do-lang-yen-thai"]
+}

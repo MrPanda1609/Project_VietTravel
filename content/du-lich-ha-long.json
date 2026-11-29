@@ -1,0 +1,18 @@
+{
+  "title": "Tour du lịch Hạ Long",
+  "section": "trips",
+  "order": 6,
+  "topics": ["diem-den"],
+  "category": "Gợi ý chuyến đi | Quảng Ninh",
+  "summary": "Một ngày trên vịnh để nhìn các đảo đá vôi từ mặt nước. Chọn tuyến theo thời gian trên tàu và những điểm dừng bạn muốn ghé.",
+  "cover": {"file": "ha-long-anh-bia.webp", "alt": "Tàu tham quan giữa các đảo đá vôi trên vịnh Hạ Long", "caption": "Tàu tham quan giữa những đảo đá vôi trên vịnh Hạ Long.", "width": 1347, "height": 1023},
+  "body": [
+    {"p": "Từ trên tàu, từng vách đá hiện ra khi thuyền đổi hướng. Nhìn gần mặt nước có thể thấy những chỗ chân đảo bị khoét lõm. Những dạng địa hình này là một phần của cảnh quan đá vôi Hạ Long – Quần đảo Cát Bà được UNESCO ghi danh."},
+    {"heading": "Chọn tuyến từ các điểm dừng"},
+    {"p": "Trước khi đặt một chuyến, hãy xem tàu rời bến nào, thời gian đi bao lâu và tuyến có những điểm dừng nào. Nếu đi cùng trẻ nhỏ hoặc người lớn tuổi, nên hỏi ngay về bậc lên xuống tàu và khoảng đi bộ ở mỗi điểm."},
+    {"image": {"file": "thuyen-tren-vinh.webp", "alt": "Thuyền nhỏ trước các khối núi đá trên vịnh Hạ Long", "caption": "Một thuyền nhỏ giữa các đảo đá vôi Hạ Long.", "width": 1600, "height": 1067, "credit": {"author": "Vyacheslav Argenberg", "url": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay,_Vietnam,_Fishing_boat.jpg", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "changes": "Giảm kích thước, nén WebP"}}},
+    {"p": "Chừa thời gian ở ngoài boong để ngắm vịnh khi tàu di chuyển. Nếu mang theo máy ảnh, một góc rộng ghi được khoảng cách giữa các cụm đảo, còn góc hẹp giúp thấy rõ vân đá và cây bám trên vách."}
+  ],
+  "sources": [{"label": "UNESCO · Vịnh Hạ Long – Quần đảo Cát Bà", "url": "https://whc.unesco.org/en/list/672/"}],
+  "related": ["du-lich-lang-nghe", "lang-lua-van-phuc"]
+}

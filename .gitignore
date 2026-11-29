@@ -1,0 +1,7 @@
+/dist/
+/node_modules/
+/Fonts/
+/Links/
+/*.ai
+/*Report.txt
+.DS_Store

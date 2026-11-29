@@ -1,0 +1,19 @@
+{
+  "title": "Trà sen Tây Hồ: “Thiên cổ đệ nhất trà”",
+  "section": "stories",
+  "order": 3,
+  "trend": 2,
+  "topics": ["am-thuc", "dong-chay"],
+  "category": "Hà Nội | Ẩm thực",
+  "summary": "Quanh Hồ Tây, mùa sen cũng là mùa ướp trà. Hương sen vào chén trà qua một công việc tỉ mỉ, bắt đầu từ việc tách những hạt gạo sen nhỏ khỏi bông.",
+  "cover": {"file": "uop-tra-sen.webp", "alt": "Bàn tay tách cánh sen bên một bộ chén trà", "caption": "Sen và trà trên bàn ướp.", "width": 1028, "height": 586},
+  "body": [
+    {"p": "Một mẻ trà sen bắt đầu khi hoa còn tươi. Người làm trà tách những hạt nhỏ ở đầu nhị, gọi là gạo sen, rồi trộn chúng với trà. Công đoạn này tốn thời gian vì lượng gạo lấy được từ mỗi bông rất ít."},
+    {"heading": "Hương sen theo từng lượt ướp"},
+    {"p": "Với cách ướp gạo sen, trà được ủ cùng phần gạo đã tách. Sau một lượt, người làm sàng bỏ gạo cũ và có thể ướp thêm bằng gạo mới. Còn với cách ướp nguyên bông, trà được đặt vào giữa các lớp cánh, sau đó bông sen được khép lại."},
+    {"image": {"file": "tra-sen-kho.webp", "alt": "Trà sen khô trên một chiếc đĩa", "caption": "Trà sen khô chụp tại Hà Nội.", "width": 1600, "height": 1200, "credit": {"author": "VuThiAnh", "url": "https://commons.wikimedia.org/wiki/File:Tra_sen_-_Vietnamese_Lotus_Tea.JPG", "license": "Phạm vi công cộng", "changes": "Giảm kích thước, nén WebP"}}},
+    {"p": "Khi uống, có thể ngửi hương ngay lúc vừa rót và thử lại khi chén đã nguội bớt. Ở lượt thứ hai, vị trà thường dễ nhận ra hơn. Đó cũng là dịp để hỏi người làm trà về cách ướp họ đã chọn."}
+  ],
+  "sources": [{"label": "Sở Văn hóa và Thể thao Hà Nội · Trà sen Hồ Tây", "url": "https://sovhtt.hanoi.gov.vn/tra-sen-ho-tay/"}],
+  "related": ["giay-do-lang-yen-thai", "lang-lua-van-phuc"]
+}
