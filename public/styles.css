@@ -544,7 +544,7 @@ h1, h2, h3 {
 .results-list li { padding-bottom: 23px; border-bottom: 1px solid var(--line); }
 
 .article { max-width: 1000px; margin: 29px auto 0; }
-.article-header, .article-body { max-width: 710px; margin-inline: auto; }
+.article-lead, .article-body { max-width: 710px; }
 
 .article-header h1 {
   font-size: clamp(1.95rem, 4.2vw, 3.5rem);
@@ -593,7 +593,7 @@ figcaption {
 figcaption a, .article-sources a { text-decoration: underline; text-underline-offset: .18em; }
 
 .article-body {
-  margin-top: 30px;
+  margin: 30px auto 0;
   font-size: clamp(1.06rem, 1.65vw, 1.18rem);
   line-height: 1.68;
 }
