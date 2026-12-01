@@ -1,0 +1,47 @@
+{
+  "title": "Giữ sắc thổ cẩm, nối dài văn hóa Mông",
+  "author": "NguyeenxTus",
+  "section": "stories",
+  "order": 8,
+  "trend": 8,
+  "topics": [
+    "diem-den",
+    "truyen-thong"
+  ],
+  "category": "Văn hóa bản địa | Nghề thủ công truyền thống",
+  "summary": "Dưới chân dãy Hoàng Liên Sơn, bản Cát Cát hiện lên với những nếp nhà, dòng suối len qua khe đá và các guồng nước. Một chuyến đi bộ qua bản cũng là dịp để nhìn gần hơn những tấm vải dệt và trang phục của người Mông.",
+  "cover": {
+    "file": "tho-cam-mong.webp",
+    "alt": "Những người phụ nữ ngồi trước các dải vải thổ cẩm nhiều màu",
+    "width": 1200,
+    "height": 747
+  },
+  "body": [
+    {
+      "heading": "Từ con đường vào bản đến tấm vải"
+    },
+    {
+      "p": "Cát Cát là một trong những bản có thể đi bộ từ khu vực Sa Pa. Bên những sạp vải, có thể nhìn rõ sợi dệt, đường thêu và các mảng màu trên từng món đồ. Các chi tiết ấy thường dễ nhận ra hơn khi quan sát mặt vải và những đường may ở mép."
+    },
+    {
+      "heading": "Ghé một buổi làm vải"
+    },
+    {
+      "p": "Ở Sa Pa có các buổi trải nghiệm dệt, thêu và vẽ sáp ong. Người tham gia có thể xem cách một đường nét được đặt lên vải trước khi nhuộm. Nếu muốn mua đồ thủ công, hãy hỏi người bán về chất liệu, nơi làm và cách giặt để hiểu rõ món đồ mình chọn."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Vietnam Tourism · Sa Pa",
+      "url": "https://vietnam.travel/place-to-go/northern-midlands-mountains/sapa/"
+    },
+    {
+      "label": "Vietnam Tourism · Nghề thủ công và trải nghiệm ở Sa Pa",
+      "url": "https://www.vietnam.travel/things-to-do/sapa-itinerary-sustainable-travellers"
+    }
+  ],
+  "related": [
+    "sac-cham",
+    "lang-lua-van-phuc"
+  ]
+}

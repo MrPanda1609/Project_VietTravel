@@ -32,4 +32,4 @@ Gửi cho AI một tệp JSON bài mẫu, ghi chú nội dung, danh sách ảnh 
 
 Bản dựng dùng trang chủ desktop, trang bài desktop và trang chủ mobile từ bộ thiết kế Illustrator. Logo, biểu tượng và phần lớn ảnh lấy từ bộ thiết kế. Các ảnh tư liệu ngoài bộ thiết kế có ghi nguồn dưới ảnh. Hai tệp font Montserrat dùng giấy phép SIL OFL 1.1 kèm trong `public/fonts/`.
 
-Cụm tour mở các bài giới thiệu chuyến đi. Đăng nhập, đăng ký và viết bài được hiển thị theo mẫu ở trạng thái chưa khả dụng.
+Cụm tour mở các bài giới thiệu chuyến đi. Trên điện thoại, vuốt ngang để xem các tour. Khung Bình luận và vị trí ADS hiển thị nội dung mẫu từ thiết kế. Đăng nhập, đăng ký và viết bài được hiển thị theo mẫu ở trạng thái chưa khả dụng. Số điện thoại tại chân trang dùng định dạng che số của bản final.

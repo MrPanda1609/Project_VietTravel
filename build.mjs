@@ -66,8 +66,9 @@ if (featured.length !== 1) throw new Error('Chọn đúng một bài có section
 const widthFor = {
   hero: '(max-width: 900px) 94vw, (max-width: 1366px) 63vw, 820px',
   row: '(max-width: 560px) 36vw, (max-width: 900px) 32vw, 320px',
-  trend: '110px',
-  trip: '(max-width: 560px) 85vw, (max-width: 1366px) 27vw, 365px',
+  trend: '(max-width: 720px) 100px, 190px',
+  trip: '(max-width: 720px) 78vw, (max-width: 1366px) 27vw, 365px',
+  'read-next': '(max-width: 1366px) 28vw, 387px',
   promo: '350px',
   story: '(max-width: 900px) 94vw, (max-width: 1366px) 58vw, 789px',
   related: '(max-width: 560px) 92vw, 360px',
@@ -125,7 +126,7 @@ function header(root) {
         <div class="utilities">
           <span class="social-placeholder" role="img" aria-label="Facebook">${glyph('facebook', root)}</span>
           <a href="${home}?chuyen-muc=diem-den#ket-qua" aria-label="Điểm đến" title="Điểm đến">${glyph('pin', root)}</a>
-          <a href="tel:+84982222998" aria-label="Gọi hotline" title="Hotline">${glyph('phone', root)}</a>
+          <a href="#toa-soan" aria-label="Liên hệ tòa soạn" title="Liên hệ tòa soạn">${glyph('phone', root)}</a>
         </div>
         <a class="wordmark" href="${home}" aria-label="Vietnam Travel, trang chủ">
           <img src="${root}images/wordmark.png" alt="" width="147" height="54">
@@ -169,14 +170,14 @@ ${body}
 const hrefFor = (article, root) => root + 'bai-viet/' + article.slug + '.html';
 function entry(article, kind, root = '') {
   const heading = { hero: 'h1', row: 'h2' }[kind] || 'h3';
-  const showDescription = !['trend', 'related'].includes(kind);
+  const showDescription = kind !== 'related';
   return `<a class="entry-link entry-link--${kind}" href="${hrefFor(article, root)}">
     <div class="entry-media">${photo(article.cover, root, widthFor[kind], { eager: kind === 'hero', decorative: true })}</div>
     <div class="entry-text">
       <${heading} class="entry-title">${escape(article.title)}</${heading}>
-      ${kind === 'hero' ? '<p class="feature-category"><strong>Chuyên mục:</strong> ' + escape(article.category) + '</p>' : ''}
+      ${kind === 'hero' || (kind === 'read-next' && article.section === 'featured') ? '<p class="feature-category"><strong>Chuyên mục:</strong> ' + escape(article.category) + '</p>' : ''}
       ${showDescription ? '<p class="entry-summary">' + escape(article.summary) + '</p>' : ''}
-      ${['row', 'hero'].includes(kind) ? byline(article, root, 'entry-category') : ''}
+      ${['row', 'hero', 'trend', 'read-next'].includes(kind) ? byline(article, root, 'entry-category') : ''}
     </div>
   </a>`;
 }
@@ -186,6 +187,12 @@ const trends = articles.filter(article => article.trend).sort((a, b) => a.trend 
 const trips = articles.filter(article => article.section === 'trips');
 const sea = { file: 'ha-long-toan-canh.webp', alt: '', width: 1538, height: 1023 };
 const bayTour = bySlug.get('du-lich-ha-long');
+const sampleComments = [
+  ['lang-lua-van-phuc', 'KieuTranggg', 'Lụa đẹp lắm á cả nhà :>>>, em mua ở đây nhiều rồi.'],
+  ['phap-lam-hue', 'Levi', 'Bài viết khiến mình cảm thấy thực sự thích thú về dòng nghệ thuật này.'],
+  ['giu-sac-tho-cam', 'PhuongThanh', 'Đẹp quá ò!!'],
+  ['tra-sen-tay-ho', 'PhuongThanh', 'Trà sen Tây Hồ thơm thật sự rất cuốn, hương sen nhẹ nhàng mà tinh tế. Mình thích cái vị trà thanh, hậu vị thoang thoảng mùi sen. Thưởng thức mới cảm nhận được sự cầu kỳ của người làm trà.'],
+];
 
 function byline(article, root, className) {
   return article.author ? '<p class="' + className + '">' + glyph('avatar', root) + ' Tác giả: ' + escape(article.author) + '</p>' : '';
@@ -203,6 +210,18 @@ function sidebar(root) {
       <div class="trending-list">${trends.map(article => entry(article, 'trend', root)).join('')}</div>
     </aside>
     ${entry(bayTour, 'promo', root)}
+    <section class="sample-comments" aria-labelledby="tieu-de-binh-luan">
+      <h2 id="tieu-de-binh-luan">Bình luận</h2>
+      ${sampleComments.map(([slug, name, message]) => {
+        const article = bySlug.get(slug);
+        return `<article class="sample-comment">
+          <h3><a href="${hrefFor(article, root)}">${escape(article.title)}</a></h3>
+          <div class="comment-byline">${glyph('avatar', root)} <strong>${escape(name)}</strong></div>
+          <blockquote>${escape(message)}<time datetime="2026-08-08">8 tháng 8 năm 2026</time></blockquote>
+        </article>`;
+      }).join('')}
+    </section>
+    <aside class="ad-slot" aria-label="Vị trí quảng cáo">ADS</aside>
   </div>`;
 }
 
@@ -212,14 +231,14 @@ function tripsAndFooter(root) {
     <section class="trips layout-wrap" id="chuyen-di" aria-labelledby="tieu-de-chuyen-di">
       <div class="trip-panel">
         <h2 id="tieu-de-chuyen-di">Đặt vé ngay!</h2>
-        <div class="trip-grid">${trips.map(article => entry(article, 'trip', root)).join('')}</div>
+        <div class="trip-grid" role="group" aria-label="Ba tour du lịch" tabindex="0">${trips.map(article => entry(article, 'trip', root)).join('')}</div>
       </div>
     </section>
-    <footer class="editorial-footer layout-wrap">
+    <footer class="editorial-footer layout-wrap" id="toa-soan">
       <address>
         <h2>Tòa soạn Tạp chí VietnamTravel</h2>
         <p>${glyph('pin', root)} Đ/C: Số 14, ngách 15/105 Thụy Khuê, phường Tây Hồ, Hà Nội.</p>
-        <p>${glyph('phone', root)} <a href="tel:+842462815666">(024) 62815666</a> <a href="tel:+84982222998">Hotline: 098 2222 998</a></p>
+        <p>${glyph('phone', root)} <span>(024) 62815xxx</span> <span>Hotline: 098 2222 xxx</span></p>
         <p>${glyph('mail', root)} <a href="mailto:toasoan@vntravel.org.vn">toasoan@vntravel.org.vn</a></p>
         <p>${glyph('globe', root)} <a href="https://vntravel.org.vn/">https://vntravel.org.vn/</a></p>
       </address>
@@ -237,13 +256,17 @@ const home = page({
       <div class="feed">
         ${composer('')}
         <article class="featured">${entry(featured[0], 'hero')}</article>
-        <section id="bai-viet" class="story-list" aria-label="Bài viết">
+        <section id="bai-viet" class="story-list" aria-labelledby="tieu-de-bai-viet">
+          <h2 id="tieu-de-bai-viet">Du lịch truyền thống</h2>
           ${storyRows.map(article => '<article>' + entry(article, 'row') + '</article>').join('')}
+        </section>
+        <section class="home-read-next" aria-labelledby="tieu-de-doc-tiep">
+          <h2 id="tieu-de-doc-tiep">Đọc tiếp</h2>
+          <div>${[featured[0], bySlug.get('giu-sac-tho-cam')].map(article => entry(article, 'read-next')).join('')}</div>
         </section>
       </div>
       ${sidebar('')}
     </div>
-    ${tripsAndFooter('')}
   </div>
   <section class="results layout-wrap" id="ket-qua" data-results hidden aria-labelledby="results-title">
     <a class="back-link" href="index.html">${glyph('back', '')} Xem tất cả bài viết</a>
@@ -254,6 +277,7 @@ const home = page({
       ${articles.map(article => '<li data-topics="' + escape(article.topics.join(' ')) + '">' + entry(article, 'row') + '</li>').join('')}
     </template>
   </section>
+  ${tripsAndFooter('')}
   </main>`,
 });
 

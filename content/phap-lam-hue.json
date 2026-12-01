@@ -1,0 +1,46 @@
+{
+  "title": "Pháp lam Huế: Sắc lam vĩnh cửu trên cốt đồng cung đình",
+  "author": "NguyeenxTus",
+  "section": "stories",
+  "order": 7,
+  "trend": 7,
+  "topics": [
+    "truyen-thong"
+  ],
+  "category": "Văn hóa bản địa | Nghề thủ công truyền thống",
+  "summary": "Giữa những mái ngói lưu ly và hàng cột sơn son của Cố đô Huế, pháp lam hiện diện qua những mảng men màu trên cốt đồng. Lớp men xanh, vàng và trắng tạo nên các đồ án trang trí trên nhiều công trình cung đình.",
+  "cover": {
+    "file": "phap-lam-hue.webp",
+    "alt": "Chi tiết men màu và hoa văn trên một hiện vật pháp lam",
+    "width": 1200,
+    "height": 756
+  },
+  "body": [
+    {
+      "heading": "Men màu trên cốt đồng"
+    },
+    {
+      "p": "Pháp lam là đồ đồng hoặc hợp kim đồng có bề mặt tráng men. Tại Huế, người thợ dùng kỹ thuật này cho đồ dùng cung đình và các chi tiết trang trí kiến trúc. Màu men giúp hoa văn nổi rõ ngay cả ở những vị trí cao như bờ mái hoặc cổng."
+    },
+    {
+      "heading": "Nhìn pháp lam trên kiến trúc Huế"
+    },
+    {
+      "p": "Tháp Phước Duyên ở chùa Thiên Mụ còn lưu dấu trang trí pháp lam. Các nhóm phục chế tại Huế đã làm lại những chi tiết cho Ngọ Môn, điện Thái Hòa và điện Biểu Đức trong quá trình tu bổ. Khi tham quan, hãy dành thời gian nhìn các mảng trang trí từ nhiều góc để thấy màu men đổi theo ánh sáng."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bảo tàng Lịch sử quốc gia · Trang trí pháp lam ở chùa Thiên Mụ",
+      "url": "https://baotanglichsu.vn/VI/Articles/3099/69172/nhung-trang-tri-bang-phap-lam-tai-thap-phuoc-duyen-chua-thien-mu.html"
+    },
+    {
+      "label": "Bảo tàng Lịch sử quốc gia · Phục chế pháp lam",
+      "url": "https://baotanglichsu.vn/VI/Articles/3091/48949/phuc-che-va-san-xuat-thanh-cong-phap-lam-trong-trung-tu-di-tich-hue.html"
+    }
+  ],
+  "related": [
+    "sac-cham",
+    "lang-lua-van-phuc"
+  ]
+}
