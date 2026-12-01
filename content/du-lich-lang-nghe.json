@@ -4,14 +4,15 @@
   "order": 5,
   "topics": ["diem-den", "truyen-thong"],
   "category": "Gợi ý chuyến đi | Hà Nội",
-  "summary": "Một buổi đi bộ ở Vạn Phúc, từ cổng làng đến phố lụa và xưởng dệt. Dừng chân bên khung cửi để xem cách người thợ đưa hoa văn lên tấm lụa.",
+  "summary": "Từ cổng làng Vạn Phúc, đi bộ dọc phố lụa rồi ghé xưởng dệt nếu có lịch đón khách. Dành thêm thời gian xem khung cửi, đối chiếu hoa văn đang dệt với tấm vải đã hoàn thiện và hỏi cách chăm sóc lụa trước khi mang về.",
   "cover": {"file": "cong-lang-van-phuc.webp", "alt": "Cổng làng Vạn Phúc và những tấm vải xanh bên đường", "caption": "Bắt đầu chuyến đi bộ từ cổng làng Vạn Phúc.", "width": 1473, "height": 942},
   "body": [
     {"p": "Từ cổng làng Vạn Phúc, đi bộ dọc phố lụa và ghé những cửa hàng đang mở. Có thể dành nửa buổi để xem các loại vải, dừng chụp ảnh ở lối treo lụa và hỏi nơi có thể xem khung dệt."},
     {"heading": "Dừng lại ở một xưởng dệt"},
     {"p": "Nếu xưởng đón khách, hãy hỏi trước khi vào hoặc chụp ảnh. Quan sát tấm vải trên khung dệt rồi so với sản phẩm đã hoàn thiện giúp nhận ra hoa văn được hình thành ở công đoạn nào."},
     {"image": {"file": "mai-vai-van-phuc.webp", "alt": "Dải vải xanh treo dưới mái có đèn", "caption": "Một góc nhìn lên các dải vải treo dọc lối đi.", "width": 1600, "height": 900}},
-    {"p": "Nếu muốn mua lụa, hỏi rõ chất liệu, khổ vải và cách giặt trước khi chọn. Lịch đón khách do từng xưởng sắp xếp, nên kiểm tra trước nếu mục đích chính của chuyến đi là xem thợ dệt làm việc."}
+    {"p": "Nếu muốn mua lụa, hỏi rõ chất liệu, khổ vải và cách giặt trước khi chọn. Lịch đón khách do từng xưởng sắp xếp, nên kiểm tra trước nếu mục đích chính của chuyến đi là xem thợ dệt làm việc."},
+    {"p": "Nếu đi theo nhóm nhỏ, có thể chọn một điểm dừng chính để xem dệt và dành phần còn lại để đi bộ. Một người hỏi người thợ về công đoạn đang làm, những người khác có thể đứng quan sát ở vị trí xưởng hướng dẫn. Cách ghé này dễ sắp xếp hơn khi xưởng vừa làm việc vừa đón khách."}
   ],
-  "related": ["lang-lua-van-phuc", "du-lich-ha-long"]
+  "sources": [{"label": "Vietnam Tourism · Làng lụa cổ truyền Việt Nam", "url": "https://vietnam.travel/vi/things-to-do/wander-ancient-traditional-silk-villages-vietnam/"}]
 }

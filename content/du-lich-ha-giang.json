@@ -6,7 +6,7 @@
     "diem-den"
   ],
   "category": "Gợi ý chuyến đi | Hà Giang",
-  "summary": "Theo những cung đường đèo qua cao nguyên đá, ghé các bản làng vùng cao và ngắm sông Nho Quế từ Mã Pì Lèng.",
+  "summary": "Từ Quản Bạ qua Yên Minh đến Đồng Văn, cảnh quan đổi dần từ thung lũng sang những sườn đá vôi. Dành một buổi cho phố cổ trước khi qua đèo Mã Pì Lèng, nơi có thể nhìn xuống sông Nho Quế.",
   "cover": {
     "file": "ha-giang-deo.webp",
     "alt": "Đường đèo uốn qua những dãy núi đá ở Hà Giang",
@@ -25,10 +25,8 @@
     },
     {
       "p": "Từ đèo Mã Pì Lèng, có thể nhìn xuống dòng Nho Quế ở phía dưới. Nếu chọn đi thuyền, hãy dành riêng thời gian cho đường xuống bến và hỏi trước giờ hoạt động. Những ngày mưa hoặc sương dày, nên điều chỉnh lịch để di chuyển khi tầm nhìn tốt hơn."
-    }
+    },
+    {"p": "Đoạn Đồng Văn đi Mèo Vạc qua Mã Pì Lèng phù hợp để dành riêng một buổi, nhất là nếu muốn dừng ngắm sông. Khi chia lịch, hãy chừa thời gian cho các điểm dừng và lúc thời tiết thay đổi. Có thể ngủ lại Đồng Văn nếu muốn đi đoạn đèo vào sáng hôm sau."}
   ],
-  "related": [
-    "du-lich-ha-long",
-    "du-lich-lang-nghe"
-  ]
+  "sources": [{"label": "Vietnam Tourism · Lộ trình Hà Giang qua Đồng Văn và Mã Pì Lèng", "url": "https://vietnam.travel/things-to-do/ha-giang-loop-four-day-road-trip/"}]
 }

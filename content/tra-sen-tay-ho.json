@@ -6,15 +6,15 @@
   "topics": ["am-thuc", "dong-chay"],
   "category": "Hà Nội | Ẩm thực",
   "author": "NguyeenxTus",
-  "summary": "Trà sen Tây Hồ gắn với nếp thưởng trà của người Hà Nội. Mỗi mùa sen, người ướp tách những hạt gạo sen nhỏ khỏi bông rồi trộn với trà để hương sen thấm dần vào từng cánh trà.",
+  "summary": "Trà sen Tây Hồ gắn với nếp thưởng trà của người Hà Nội. Ở Quảng An, người làm trà thường chọn sen Bách Diệp, tách từng hạt gạo sen khỏi bông rồi trộn với trà. Với cách ướp gạo sen, một mẻ có thể qua nhiều lượt thay gạo để hương hoa ngấm dần vào cánh trà.",
   "cover": {"file": "uop-tra-sen.webp", "alt": "Bàn tay tách cánh sen bên một bộ chén trà", "caption": "Sen và trà trên bàn ướp.", "width": 1028, "height": 586},
   "body": [
     {"p": "Một mẻ trà sen bắt đầu khi hoa còn tươi. Người làm trà tách những hạt nhỏ ở đầu nhị, gọi là gạo sen, rồi trộn chúng với trà. Công đoạn này tốn thời gian vì lượng gạo lấy được từ mỗi bông rất ít."},
     {"heading": "Hương sen theo từng lượt ướp"},
     {"p": "Với cách ướp gạo sen, trà được ủ cùng phần gạo đã tách. Sau một lượt, người làm sàng bỏ gạo cũ và có thể ướp thêm bằng gạo mới. Còn với cách ướp nguyên bông, trà được đặt vào giữa các lớp cánh, sau đó bông sen được khép lại."},
     {"image": {"file": "tra-sen-kho.webp", "alt": "Trà sen khô trên một chiếc đĩa", "caption": "Trà sen khô chụp tại Hà Nội.", "width": 1600, "height": 1200, "credit": {"author": "VuThiAnh", "url": "https://commons.wikimedia.org/wiki/File:Tra_sen_-_Vietnamese_Lotus_Tea.JPG", "license": "Phạm vi công cộng", "changes": "Giảm kích thước, nén WebP"}}},
-    {"p": "Khi uống, có thể ngửi hương ngay lúc vừa rót và thử lại khi chén đã nguội bớt. Ở lượt thứ hai, vị trà thường dễ nhận ra hơn. Đó cũng là dịp để hỏi người làm trà về cách ướp họ đã chọn."}
+    {"p": "Khi uống, có thể ngửi hương ngay lúc vừa rót và thử lại khi chén đã nguội bớt. Ở lượt thứ hai, vị trà thường dễ nhận ra hơn. Đó cũng là dịp để hỏi người làm trà về cách ướp họ đã chọn."},
+    {"p": "Khi sen Bách Diệp vào mùa, việc ướp trà bắt đầu từ khâu chọn hoa còn tươi. Với trà sen xổi, người uống có thể mở bông để lấy phần trà đã ủ bên trong. Trà ướp gạo thành phẩm thường ở dạng khô. Hỏi người làm về hai cách ướp sẽ giúp người mua chọn được thứ trà phù hợp với lúc dùng và cách bảo quản."}
   ],
-  "sources": [{"label": "Sở Văn hóa và Thể thao Hà Nội · Trà sen Hồ Tây", "url": "https://sovhtt.hanoi.gov.vn/tra-sen-ho-tay/"}],
-  "related": ["giay-do-lang-yen-thai", "lang-lua-van-phuc"]
+  "sources": [{"label": "Phường Tây Hồ · Nghệ thuật chế biến trà sen", "url": "https://tayho.hanoi.gov.vn/van-hoa-xa-hoi/nghe-thuat-che-bien-tra-sen-tay-ho-2697260623212940666.htm"}]
 }

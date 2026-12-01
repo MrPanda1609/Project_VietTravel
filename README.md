@@ -17,7 +17,7 @@ Lệnh xem trước mở website tại http://127.0.0.1:4173/. Bản build cần
 
 1. Sao chép một bài trong `content/`, chẳng hạn `lang-lua-van-phuc.json`. Tên tệp viết thường, không dấu, ngăn từ bằng dấu gạch nối. Tên này sẽ nằm trong đường dẫn của bài.
 2. Chọn `section` là `stories` cho bài thường, `trips` cho gợi ý chuyến đi, hoặc `featured` cho bài nổi bật. Trang chủ có một bài nổi bật. Dùng `order` để xếp bài và thêm `trend` dạng số nếu muốn đưa bài vào mục Xu hướng.
-3. Đặt ảnh trong `public/images/`. Điền tên tệp, mô tả `alt`, chú thích, kích thước ảnh và nguồn nếu có. Trong `body`, lần lượt thêm các khối `p`, `heading`, `image` hoặc `gallery` gồm hai ảnh. Dùng `related` để trỏ tới các bài đã có.
+3. Đặt ảnh trong `public/images/`. Điền tên tệp, mô tả `alt`, chú thích, kích thước ảnh và nguồn nếu có. Trong `body`, lần lượt thêm các khối `p`, `heading`, `image` hoặc `gallery` gồm hai ảnh.
 4. Chạy `npm run build`. Bản build sẽ dừng và báo tên bài nếu thiếu ảnh, trỏ sai bài liên quan hoặc có cấu trúc bắt buộc chưa hợp lệ.
 
 Các mã `topics` hiện có: `diem-den`, `dong-chay`, `truyen-thong`, `am-thuc`.

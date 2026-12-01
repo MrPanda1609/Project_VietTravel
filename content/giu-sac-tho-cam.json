@@ -28,7 +28,8 @@
     },
     {
       "p": "Ở Sa Pa có các buổi trải nghiệm dệt, thêu và vẽ sáp ong. Người tham gia có thể xem cách một đường nét được đặt lên vải trước khi nhuộm. Nếu muốn mua đồ thủ công, hãy hỏi người bán về chất liệu, nơi làm và cách giặt để hiểu rõ món đồ mình chọn."
-    }
+    },
+    {"p": "Nghệ nhân Ly Thy Ker kể với Vietnam Tourism rằng, trong cộng đồng người Mông Đen của chị, lanh được dùng để may trang phục. Sợi lanh được đưa lên khung dệt rồi tấm vải mới đem nhuộm chàm. Khi xem một món đồ làm theo lối này, có thể nhìn gần vào đầu mép để thấy đường sợi của vải nền, trước khi quan sát phần thêu hoặc hoa văn trên mặt."}
   ],
   "sources": [
     {
@@ -38,10 +39,7 @@
     {
       "label": "Vietnam Tourism · Nghề thủ công và trải nghiệm ở Sa Pa",
       "url": "https://www.vietnam.travel/things-to-do/sapa-itinerary-sustainable-travellers"
-    }
-  ],
-  "related": [
-    "sac-cham",
-    "lang-lua-van-phuc"
+    },
+    {"label": "Vietnam Tourism · Nghệ nhân Ly Thy Ker kể về nghề dệt và vẽ sáp ong", "url": "https://vietnam.travel/things-to-do/my-sa-pa-ly-thy-ker/"}
   ]
 }

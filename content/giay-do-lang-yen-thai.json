@@ -6,15 +6,15 @@
   "topics": ["dong-chay", "truyen-thong"],
   "category": "Hà Nội | Làng nghề",
   "author": "NguyeenxTus",
-  "summary": "Yên Thái từng nổi tiếng với nghề làm giấy vùng Bưởi. Tờ giấy dó mỏng bắt đầu từ vỏ cây đã được xử lý, giã thành bột rồi seo bằng một chiếc liềm tre.",
+  "summary": "Yên Thái từng nổi tiếng với nghề làm giấy ở vùng Bưởi. Từ vỏ dó đã được xử lý và giã thành bột, người thợ dùng liềm tre để seo từng tờ. Tờ giấy còn ướt được xếp chồng, ép cho ráo rồi tách ra đem phơi. Giấy thành phẩm vẫn nhìn thấy những sợi xơ nhỏ khi đưa ra ánh sáng.",
   "cover": {"file": "seo-giay-do.webp", "alt": "Hai người thao tác bên bể và khuôn seo giấy", "caption": "Thao tác seo giấy bên bể bột.", "width": 1024, "height": 576},
   "body": [
     {"p": "Yên Thái nằm trong vùng Bưởi ở Hà Nội. Trước đây, giấy làm ở đây được dùng để viết và in. Tiếng chày giã nguyên liệu đi vào câu ca về Yên Thái, gợi lại một công đoạn cần nhiều sức trong cả chuỗi làm giấy."},
     {"heading": "Nhấc một tờ giấy từ mặt nước"},
     {"p": "Trong bể seo, xơ dó đã được giã và hòa vào nước. Người làm đưa liềm seo xuống rồi nhấc lên theo một nhịp đều để xơ phủ mỏng trên mặt liềm. Khi nước rút, lớp xơ ướt được chuyển sang chồng giấy để ép nước và đem phơi."},
     {"image": {"file": "tranh-dong-ho.webp", "alt": "Tranh dân gian Đông Hồ Đám cưới chuột", "caption": "Tranh Đông Hồ “Đám cưới chuột” tại Bảo tàng Mỹ thuật Việt Nam, minh họa một ứng dụng của giấy thủ công.", "width": 1600, "height": 1088, "credit": {"author": "Daderot", "url": "https://commons.wikimedia.org/wiki/File:Mice%27s_wedding,_Dong_Ho_picture,_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05290.JPG", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "changes": "Giảm kích thước, nén WebP"}}},
-    {"p": "Đưa tờ giấy ra ánh sáng, có thể nhận ra những sợi nhỏ nằm đan vào nhau. Độ dày và bề mặt thay đổi theo cách seo và hoàn thiện, nên giấy dùng để viết có thể khác giấy dùng cho tranh in."}
+    {"p": "Đưa tờ giấy ra ánh sáng, có thể nhận ra những sợi nhỏ nằm đan vào nhau. Độ dày và bề mặt thay đổi theo cách seo và hoàn thiện, nên giấy dùng để viết có thể khác giấy dùng cho tranh in."},
+    {"p": "Trong không gian giới thiệu nghề giấy ở Yên Thái, liềm seo được đặt cùng cối giã, bể seo và những tờ giấy đã phơi. Xem các dụng cụ cạnh nhau, người xem dễ hình dung công việc được chia như thế nào. Người đứng bên bể phải giữ nhịp tay để lớp xơ phủ đều, còn người tách giấy sau khi ép phải nhẹ tay để mép tờ không rách."}
   ],
-  "sources": [{"label": "VOV · Nghề giấy dó ở vùng Hồ Tây", "url": "https://vov.gov.vn/do-paper-craft-revived-in-hanois-west-lake-area-dtnew-1099451"}],
-  "related": ["lang-lua-van-phuc", "tra-sen-tay-ho"]
+  "sources": [{"label": "VOV5 · Hồi sinh nghề giấy dó Yên Thái", "url": "https://vovworld.vn/vi-VN/chuyen-cua-lang/hoi-sinh-nghe-lam-giay-do-yen-thai-2234296.vov5"}]
 }

@@ -13,6 +13,15 @@ document.addEventListener('click', event => {
   }
 });
 
+for (const close of document.querySelectorAll('.ad-close')) {
+  close.hidden = false;
+  close.addEventListener('click', () => {
+    const ad = close.closest('.ad-slot');
+    ad.previousElementSibling.querySelector('h2').focus({ preventScroll: true });
+    ad.hidden = true;
+  });
+}
+
 const today = document.querySelector('[data-today]');
 today.textContent = new Intl.DateTimeFormat('vi-VN', {
   weekday: 'long', day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'Asia/Ho_Chi_Minh',

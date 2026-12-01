@@ -43,7 +43,7 @@ function validateImage(image, slug) {
 }
 
 for (const article of articles) {
-  const { slug, title, summary, category, section, body, related = [], sources = [] } = article;
+  const { slug, title, summary, category, section, body, sources = [] } = article;
   if (!matchSlug.test(slug) || ![title, summary, category].every(usableText) || !sections.has(section) ||
     !Number.isFinite(article.order) || !Array.isArray(article.topics) ||
     !article.topics.every(topic => Object.hasOwn(topics, topic)) || !Array.isArray(body) || !body.length) {
@@ -57,7 +57,6 @@ for (const article of articles) {
       block.gallery.forEach(image => validateImage(image, slug));
     } else if (!usableText(block.p) && !usableText(block.heading)) throw new Error(slug + ' có khối nội dung trống.');
   }
-  if (!related.every(id => id !== slug && bySlug.has(id))) throw new Error(slug + ' có bài đọc tiếp không hợp lệ.');
   if (!sources.every(source => validUrl(source.url) && usableText(source.label))) throw new Error(slug + ' có nguồn không hợp lệ.');
 }
 const featured = articles.filter(article => article.section === 'featured');
@@ -71,7 +70,6 @@ const widthFor = {
   'read-next': '(max-width: 1366px) 28vw, 387px',
   promo: '350px',
   story: '(max-width: 900px) 94vw, (max-width: 1366px) 58vw, 789px',
-  related: '(max-width: 560px) 92vw, 360px',
 };
 
 function photo(image, root, sizes, { eager = false, decorative = false } = {}) {
@@ -97,6 +95,7 @@ function glyph(name, root) {
     back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
     facebook: '<path fill="currentColor" stroke="none" d="M14.1 22v-8.8h3l.45-3.45H14.1V7.6c0-1 .28-1.7 1.73-1.7h1.85V2.8a24 24 0 0 0-2.7-.14c-2.68 0-4.51 1.64-4.51 4.65v2.44h-3v3.45h3V22z"/>',
     phone: '<path d="m9 3 2 5-3 2a13 13 0 0 0 6 6l2-3 5 2v3a3 3 0 0 1-3 3A17 17 0 0 1 3 6a3 3 0 0 1 3-3z"/>',
+    close: '<path d="m6 6 12 12M18 6 6 18"/>',
     mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
     globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
   };
@@ -170,13 +169,12 @@ ${body}
 const hrefFor = (article, root) => root + 'bai-viet/' + article.slug + '.html';
 function entry(article, kind, root = '') {
   const heading = { hero: 'h1', row: 'h2' }[kind] || 'h3';
-  const showDescription = kind !== 'related';
   return `<a class="entry-link entry-link--${kind}" href="${hrefFor(article, root)}">
     <div class="entry-media">${photo(article.cover, root, widthFor[kind], { eager: kind === 'hero', decorative: true })}</div>
     <div class="entry-text">
       <${heading} class="entry-title">${escape(article.title)}</${heading}>
       ${kind === 'hero' || (kind === 'read-next' && article.section === 'featured') ? '<p class="feature-category"><strong>Chuyên mục:</strong> ' + escape(article.category) + '</p>' : ''}
-      ${showDescription ? '<p class="entry-summary">' + escape(article.summary) + '</p>' : ''}
+      <p class="entry-summary">${escape(article.summary)}</p>
       ${['row', 'hero', 'trend', 'read-next'].includes(kind) ? byline(article, root, 'entry-category') : ''}
     </div>
   </a>`;
@@ -211,7 +209,7 @@ function sidebar(root) {
     </aside>
     ${entry(bayTour, 'promo', root)}
     <section class="sample-comments" aria-labelledby="tieu-de-binh-luan">
-      <h2 id="tieu-de-binh-luan">Bình luận</h2>
+      <h2 id="tieu-de-binh-luan" tabindex="-1">Bình luận</h2>
       ${sampleComments.map(([slug, name, message]) => {
         const article = bySlug.get(slug);
         return `<article class="sample-comment">
@@ -221,7 +219,11 @@ function sidebar(root) {
         </article>`;
       }).join('')}
     </section>
-    <aside class="ad-slot" aria-label="Vị trí quảng cáo">ADS</aside>
+    <aside class="ad-slot" aria-label="Quảng cáo mẫu">
+      <img src="${root}images/quang-cao-vnpay.webp" width="736" height="736" alt="VNPAY Cả nhà xem phim" loading="lazy" decoding="async">
+      <span class="ad-label">Quảng cáo</span>
+      <button class="ad-close" type="button" aria-label="Đóng quảng cáo" hidden>${glyph('close', root)}</button>
+    </aside>
   </div>`;
 }
 
@@ -320,8 +322,6 @@ function articlePage(article) {
             article.sources.map(source => '<li><a href="' + escape(source.url) + '">' + escape(source.label) + '</a></li>').join('') + '</ul></div>' : ''}
         </div>
       </article>
-      ${article.related?.length ? '<section class="related" aria-labelledby="doc-tiep"><h2 id="doc-tiep">Đọc tiếp</h2><div>' +
-        article.related.map(slug => entry(bySlug.get(slug), 'related', root)).join('') + '</div></section>' : ''}
       </div>
       ${sidebar(root)}
       </div>

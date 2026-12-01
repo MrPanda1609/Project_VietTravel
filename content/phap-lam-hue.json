@@ -27,7 +27,8 @@
     },
     {
       "p": "Tháp Phước Duyên ở chùa Thiên Mụ còn lưu dấu trang trí pháp lam. Các nhóm phục chế tại Huế đã làm lại những chi tiết cho Ngọ Môn, điện Thái Hòa và điện Biểu Đức trong quá trình tu bổ. Khi tham quan, hãy dành thời gian nhìn các mảng trang trí từ nhiều góc để thấy màu men đổi theo ánh sáng."
-    }
+    },
+    {"p": "Đồ tráng men còn xuất hiện trong những vật dụng của triều Nguyễn. Bảo tàng Lịch sử quốc gia giới thiệu các hiện vật pháp lam dùng trong sinh hoạt và tế tự. Quan sát một chiếc bình ở cự ly gần, khách có thể thấy đồ án men chạy theo thân uốn cong, khác với cách bố trí mảng trang trí trên bờ nóc hay cổng ở ngoài trời."}
   ],
   "sources": [
     {
@@ -37,10 +38,7 @@
     {
       "label": "Bảo tàng Lịch sử quốc gia · Phục chế pháp lam",
       "url": "https://baotanglichsu.vn/VI/Articles/3091/48949/phuc-che-va-san-xuat-thanh-cong-phap-lam-trong-trung-tu-di-tich-hue.html"
-    }
-  ],
-  "related": [
-    "sac-cham",
-    "lang-lua-van-phuc"
+    },
+    {"label": "Bảo tàng Lịch sử quốc gia · Cổ vật pháp lam cung đình Huế", "url": "https://baotanglichsu.vn/vi/Articles/3091/5496/hue-trung-bay-200-co-vat-phap-lam-son-mai-va-gom-su.html"}
   ]
 }
