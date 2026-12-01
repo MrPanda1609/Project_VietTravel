@@ -2,17 +2,77 @@
   "title": "Sắc chàm: “Hồn xanh của núi rừng”",
   "section": "featured",
   "order": 1,
-  "topics": ["dong-chay", "truyen-thong"],
+  "topics": [
+    "dong-chay",
+    "truyen-thong"
+  ],
   "category": "Văn hóa bản địa | Nghề thủ công truyền thống",
   "summary": "Có những sắc màu không chỉ được tạo nên từ thiên nhiên, mà còn được lưu giữ bằng ký ức và đôi bàn tay con người. Giữa đại ngàn xanh thẳm, sắc chàm hiện diện như một dấu ấn văn hóa bền bỉ, mang theo câu chuyện về đất, cây cỏ và những thế hệ người vùng cao.",
-  "cover": {"file": "sac-cham.webp", "alt": "Ba phụ nữ ngồi bên những tấm vải nhuộm chàm", "caption": "Những tấm vải chàm được giũ và phơi ngoài trời.", "width": 1403, "height": 871},
+  "cover": {
+    "file": "sac-cham.webp",
+    "alt": "Ba phụ nữ ngồi bên những tấm vải nhuộm chàm",
+    "width": 1403,
+    "height": 871
+  },
   "body": [
-    {"p": "Trên những tấm vải phơi ngoài sân, màu chàm thay đổi theo chỗ đón nắng và chỗ còn ẩm. Mép vải đậm hơn, đường gấp ánh xanh. Những khác biệt nhỏ ấy hiện lên rõ nhất khi nhiều tấm vải được treo cạnh nhau."},
-    {"heading": "Từ mẻ nhuộm đến tấm áo"},
-    {"p": "Người thợ nhúng vải vào nước nhuộm, lấy ra và để vải tiếp xúc với không khí. Họ có thể lặp lại thao tác để màu đậm dần. Việc giũ và trải vải giúp người thợ nhìn được màu ở những chỗ dễ bị gấp hoặc chồng lên nhau."},
-    {"image": {"file": "van-cham-phoi.webp", "alt": "Một phụ nữ người Mông thu những tấm vải đã phơi", "caption": "Một phụ nữ người Mông thu vải sau khi phơi ở miền Bắc Việt Nam.", "width": 1306, "height": 910, "credit": {"author": "Brian Snelson", "url": "https://commons.wikimedia.org/wiki/File:Black_Hmong_woman_collecting_dried_dyed_material,_North_Vietnam_-_Flickr_-_exfordy.jpg", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "changes": "Nén WebP"}}},
-    {"p": "Trong trang phục của một số nhóm người Mông ở miền Bắc, vải chàm làm nền cho đường thêu và các họa tiết. Nhìn gần một chiếc áo, có thể thấy màu xanh đổi theo nếp gấp và ánh sáng, ngay cả trên những mảng vải tưởng như cùng một màu."}
+    {
+      "heading": "Từ mầm cây rừng đến sắc xanh huyền diệu"
+    },
+    {
+      "p": "Giữa những dải sương mù của miền núi phía Bắc, nơi đường đèo uốn qua các sườn núi đá, hình ảnh người phụ nữ Mông, Tày, Nùng hay Dao bên thùng nhuộm đã trở nên quen thuộc ở những nơi còn giữ nghề. Sắc xanh thẫm của vải chàm từ lâu đã trở thành “làn da thứ hai” của nhiều thế hệ. Trong chiếc áo mặc hằng ngày có công sức của người trồng chàm, người dệt vải và những nếp sinh hoạt được truyền lại trong gia đình."
+    },
+    {
+      "p": "Để tạo nên một tấm vải chàm hoàn chỉnh, người thợ phải chờ qua nhiều công đoạn. Lá chàm tươi được ngâm cho đến khi tiết màu. Phần nước được lọc rồi để chất màu lắng xuống thành cao chàm. Khi nhuộm, tấm vải bông thô được dìm trong thùng, vắt nhẹ rồi đem hong. Màu xanh đậm dần qua những lần nhúng vải và để vải tiếp xúc với không khí. Người thợ nhìn kỹ cả mặt vải lẫn nếp gấp để biết màu đã lên đều chưa."
+    },
+    {
+      "image": {
+        "file": "sac-cham-nguoi-det.webp",
+        "alt": "Người phụ nữ làm việc bên những tấm vải chàm in hoa văn",
+        "width": 1440,
+        "height": 960
+      }
+    },
+    {
+      "heading": "Vẻ đẹp của sự kiên nhẫn và tinh tế"
+    },
+    {
+      "p": "Sức hút của vải nhuộm chàm nằm ở sắc xanh trầm. Có lúc tấm vải nhìn gần như đen, đến khi đón sáng, ánh xanh mới hiện rõ ở nếp gấp và mép vải. Trên nền màu ấy, những đường hoa văn trắng từ kỹ thuật vẽ sáp ong của người Mông hay Dao Tiền hiện lên rõ nét."
+    },
+    {
+      "p": "Người thợ dùng bút đồng nhúng vào sáp ong nóng chảy, tỉ mỉ vẽ từng đường nét hình học lên mặt vải trắng. Lớp sáp giữ màu gốc của vải tại những nơi đã vẽ. Sau khi nhuộm và tẩy sáp, phần nền chuyển xanh, những đường nét giữ lại màu sáng. Cách đặt các hình trên mặt vải và giữ khoảng cách giữa chúng cũng là một phần tay nghề được truyền từ người đi trước."
+    },
+    {
+      "gallery": [
+        {
+          "file": "sac-cham-soi-vai.webp",
+          "alt": "Cận cảnh những sợi vải nhuộm chàm",
+          "width": 720,
+          "height": 1079
+        },
+        {
+          "file": "sac-cham-thung-nhuom.webp",
+          "alt": "Đôi tay nhúng vải vào thùng nhuộm chàm",
+          "width": 1000,
+          "height": 667
+        }
+      ]
+    },
+    {
+      "heading": "Tấm áo của ký ức và bản sắc dân tộc"
+    },
+    {
+      "p": "Trong đời sống của một số cộng đồng miền núi, vải chàm theo người mặc từ ngày thường đến những dịp quan trọng. Ở các gia đình còn làm nghề, trẻ em có thể học cách trồng chàm, dệt và nhuộm vải từ người lớn. Một bộ trang phục dành cho ngày cưới thường được chuẩn bị từ sớm. Tấm áo tự tay làm có thể theo người con gái về nhà chồng như một phần của hồi môn, mang theo những hoa văn và cách làm cô đã học ở nhà."
+    }
   ],
-  "sources": [{"label": "Cục Du lịch Quốc gia Việt Nam · Trang phục truyền thống", "url": "https://vietnam.travel/things-to-do/vietnam-traditional-dress-ethnic-groups/"}],
-  "related": ["lang-lua-van-phuc", "giay-do-lang-yen-thai"]
+  "sources": [
+    {
+      "label": "Cục Du lịch Quốc gia Việt Nam · Trang phục truyền thống",
+      "url": "https://vietnam.travel/things-to-do/vietnam-traditional-dress-ethnic-groups/"
+    }
+  ],
+  "related": [
+    "lang-lua-van-phuc",
+    "giay-do-lang-yen-thai"
+  ],
+  "author": "NguyeenxTus"
 }

@@ -17,7 +17,7 @@ Lệnh xem trước mở website tại http://127.0.0.1:4173/. Bản build cần
 
 1. Sao chép một bài trong `content/`, chẳng hạn `lang-lua-van-phuc.json`. Tên tệp viết thường, không dấu, ngăn từ bằng dấu gạch nối. Tên này sẽ nằm trong đường dẫn của bài.
 2. Chọn `section` là `stories` cho bài thường, `trips` cho gợi ý chuyến đi, hoặc `featured` cho bài nổi bật. Trang chủ có một bài nổi bật. Dùng `order` để xếp bài và thêm `trend` dạng số nếu muốn đưa bài vào mục Xu hướng.
-3. Đặt ảnh trong `public/images/`. Điền tên tệp, mô tả `alt`, chú thích, kích thước ảnh và nguồn nếu có. Trong `body`, lần lượt thêm các khối `p`, `heading` hoặc `image`. Dùng `related` để trỏ tới các bài đã có.
+3. Đặt ảnh trong `public/images/`. Điền tên tệp, mô tả `alt`, chú thích, kích thước ảnh và nguồn nếu có. Trong `body`, lần lượt thêm các khối `p`, `heading`, `image` hoặc `gallery` gồm hai ảnh. Dùng `related` để trỏ tới các bài đã có.
 4. Chạy `npm run build`. Bản build sẽ dừng và báo tên bài nếu thiếu ảnh, trỏ sai bài liên quan hoặc có cấu trúc bắt buộc chưa hợp lệ.
 
 Các mã `topics` hiện có: `diem-den`, `dong-chay`, `truyen-thong`, `am-thuc`.
@@ -30,4 +30,6 @@ Gửi cho AI một tệp JSON bài mẫu, ghi chú nội dung, danh sách ảnh 
 
 ## Nội dung và tài sản
 
-Sáu bài hiện tại là nội dung mẫu để duyệt bố cục. Logo, biểu tượng và ảnh gốc được lấy từ bộ thiết kế đã cung cấp. Bốn ảnh tư liệu bổ sung có ghi tác giả và nguồn dưới ảnh. Hai tệp font Montserrat dùng giấy phép SIL OFL 1.1 kèm trong `public/fonts/`.
+Bản dựng dùng trang chủ desktop, trang bài desktop và trang chủ mobile từ bộ thiết kế Illustrator. Logo, biểu tượng và phần lớn ảnh lấy từ bộ thiết kế. Các ảnh tư liệu ngoài bộ thiết kế có ghi nguồn dưới ảnh. Hai tệp font Montserrat dùng giấy phép SIL OFL 1.1 kèm trong `public/fonts/`.
+
+Cụm tour mở các bài giới thiệu chuyến đi. Đăng nhập, đăng ký và viết bài được hiển thị theo mẫu ở trạng thái chưa khả dụng.

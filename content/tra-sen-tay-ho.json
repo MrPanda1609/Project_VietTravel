@@ -5,7 +5,8 @@
   "trend": 2,
   "topics": ["am-thuc", "dong-chay"],
   "category": "Hà Nội | Ẩm thực",
-  "summary": "Quanh Hồ Tây, mùa sen cũng là mùa ướp trà. Hương sen vào chén trà qua một công việc tỉ mỉ, bắt đầu từ việc tách những hạt gạo sen nhỏ khỏi bông.",
+  "author": "NguyeenxTus",
+  "summary": "Trà sen Tây Hồ gắn với nếp thưởng trà của người Hà Nội. Mỗi mùa sen, người ướp tách những hạt gạo sen nhỏ khỏi bông rồi trộn với trà để hương sen thấm dần vào từng cánh trà.",
   "cover": {"file": "uop-tra-sen.webp", "alt": "Bàn tay tách cánh sen bên một bộ chén trà", "caption": "Sen và trà trên bàn ướp.", "width": 1028, "height": 586},
   "body": [
     {"p": "Một mẻ trà sen bắt đầu khi hoa còn tươi. Người làm trà tách những hạt nhỏ ở đầu nhị, gọi là gạo sen, rồi trộn chúng với trà. Công đoạn này tốn thời gian vì lượng gạo lấy được từ mỗi bông rất ít."},

@@ -1,0 +1,34 @@
+{
+  "title": "Tour du lịch Hà Giang",
+  "section": "trips",
+  "order": 30,
+  "topics": [
+    "diem-den"
+  ],
+  "category": "Gợi ý chuyến đi | Hà Giang",
+  "summary": "Theo những cung đường đèo qua cao nguyên đá, ghé các bản làng vùng cao và ngắm sông Nho Quế từ Mã Pì Lèng.",
+  "cover": {
+    "file": "ha-giang-deo.webp",
+    "alt": "Đường đèo uốn qua những dãy núi đá ở Hà Giang",
+    "width": 737,
+    "height": 491
+  },
+  "body": [
+    {
+      "heading": "Qua cao nguyên đá"
+    },
+    {
+      "p": "Trên đường qua Quản Bạ, Yên Minh và Đồng Văn, cảnh quan thay đổi từ thung lũng trồng trọt đến những sườn núi đá. Có thể dành một buổi đi bộ quanh phố cổ Đồng Văn để chừa thêm thời gian cho đoạn đường đèo hôm sau."
+    },
+    {
+      "heading": "Dừng ở Mã Pì Lèng"
+    },
+    {
+      "p": "Từ đèo Mã Pì Lèng, có thể nhìn xuống dòng Nho Quế ở phía dưới. Nếu chọn đi thuyền, hãy dành riêng thời gian cho đường xuống bến và hỏi trước giờ hoạt động. Những ngày mưa hoặc sương dày, nên điều chỉnh lịch để di chuyển khi tầm nhìn tốt hơn."
+    }
+  ],
+  "related": [
+    "du-lich-ha-long",
+    "du-lich-lang-nghe"
+  ]
+}

@@ -5,6 +5,7 @@
   "trend": 3,
   "topics": ["dong-chay", "truyen-thong"],
   "category": "Hà Nội | Làng nghề",
+  "author": "NguyeenxTus",
   "summary": "Yên Thái từng nổi tiếng với nghề làm giấy vùng Bưởi. Tờ giấy dó mỏng bắt đầu từ vỏ cây đã được xử lý, giã thành bột rồi seo bằng một chiếc liềm tre.",
   "cover": {"file": "seo-giay-do.webp", "alt": "Hai người thao tác bên bể và khuôn seo giấy", "caption": "Thao tác seo giấy bên bể bột.", "width": 1024, "height": 576},
   "body": [

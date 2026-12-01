@@ -5,7 +5,8 @@
   "trend": 1,
   "topics": ["diem-den", "truyen-thong"],
   "category": "Hà Nội | Làng nghề",
-  "summary": "Ở Vạn Phúc, những dải lụa giăng trên lối đi dẫn vào làng. Sau cổng là các cửa hàng và xưởng dệt, nơi có thể nhìn gần hơn vào sợi tơ, hoa văn và cách người thợ tạo nên một tấm lụa.",
+  "author": "NguyeenxTus",
+  "summary": "Tương truyền, bà Ả Lã Thị Nương đã truyền nghề ươm tơ, dệt lụa cho người dân Vạn Phúc. Ngày nay, dọc phố lụa Hà Đông, du khách có thể ghé những xưởng còn giữ khung dệt và xem cách người thợ tạo hoa văn trên mặt vải.",
   "cover": {"file": "mai-vai-van-phuc.webp", "alt": "Những dải vải màu xanh giăng dưới mái có đèn vàng", "caption": "Những dải vải xanh treo phía trên lối đi.", "width": 1600, "height": 900},
   "body": [
     {"p": "Vạn Phúc nằm ở Hà Đông, Hà Nội. Làng gắn với nghề dệt lụa lâu đời và với truyền thuyết về bà Ả Lã Thị Nương, người được dân làng thờ như tổ nghề. Ngày nay, lụa xuất hiện từ lối vào làng đến những quầy hàng mở dọc phố."},

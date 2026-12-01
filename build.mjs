@@ -7,7 +7,7 @@ const topics = {
   'am-thuc': 'Ẩm thực',
 };
 const navigation = [
-  ['#bai-viet', 'Bài viết'],
+  ['#bai-viet', 'Diễn đàn'],
   ['?chuyen-muc=diem-den#ket-qua', '#Điểm đến', 'diem-den'],
   ['?chuyen-muc=dong-chay#ket-qua', '#Dòng chảy', 'dong-chay'],
   ['#xu-huong', '#Xu hướng'],
@@ -52,7 +52,10 @@ for (const article of articles) {
   validateImage(article.cover, slug);
   for (const block of body) {
     if (block.image) validateImage(block.image, slug);
-    else if (!usableText(block.p) && !usableText(block.heading)) throw new Error(slug + ' có khối nội dung trống.');
+    else if (block.gallery) {
+      if (!Array.isArray(block.gallery) || block.gallery.length !== 2) throw new Error(slug + ' cần đúng hai ảnh trong cặp.');
+      block.gallery.forEach(image => validateImage(image, slug));
+    } else if (!usableText(block.p) && !usableText(block.heading)) throw new Error(slug + ' có khối nội dung trống.');
   }
   if (!related.every(id => id !== slug && bySlug.has(id))) throw new Error(slug + ' có bài đọc tiếp không hợp lệ.');
   if (!sources.every(source => validUrl(source.url) && usableText(source.label))) throw new Error(slug + ' có nguồn không hợp lệ.');
@@ -64,8 +67,9 @@ const widthFor = {
   hero: '(max-width: 900px) 94vw, (max-width: 1366px) 63vw, 820px',
   row: '(max-width: 560px) 36vw, (max-width: 900px) 32vw, 320px',
   trend: '110px',
-  trip: '(max-width: 560px) 92vw, (max-width: 900px) 44vw, 365px',
-  story: '(max-width: 1050px) 94vw, 1000px',
+  trip: '(max-width: 560px) 85vw, (max-width: 1366px) 27vw, 365px',
+  promo: '350px',
+  story: '(max-width: 900px) 94vw, (max-width: 1366px) 58vw, 789px',
   related: '(max-width: 560px) 92vw, 360px',
 };
 
@@ -90,8 +94,10 @@ function glyph(name, root) {
     search: '<circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.4 4.4"/>',
     arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
     back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
-    story: '<rect x="5" y="4" width="14" height="16" rx="1.5"/><path d="M8.5 8.5h7m-7 4h7m-7 4h4"/>',
-    trip: '<path d="M8.5 8V6.5A1.5 1.5 0 0 1 10 5h4a1.5 1.5 0 0 1 1.5 1.5V8M8 8v11m8-11v11"/><rect x="4" y="8" width="16" height="11" rx="2"/>',
+    facebook: '<path fill="currentColor" stroke="none" d="M14.1 22v-8.8h3l.45-3.45H14.1V7.6c0-1 .28-1.7 1.73-1.7h1.85V2.8a24 24 0 0 0-2.7-.14c-2.68 0-4.51 1.64-4.51 4.65v2.44h-3v3.45h3V22z"/>',
+    phone: '<path d="m9 3 2 5-3 2a13 13 0 0 0 6 6l2-3 5 2v3a3 3 0 0 1-3 3A17 17 0 0 1 3 6a3 3 0 0 1 3-3z"/>',
+    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
   };
   return '<svg class="glyph glyph--' + name + '" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths[name] + '</svg>';
 }
@@ -107,16 +113,19 @@ function header(root) {
   <header class="masthead">
     <div class="bar">
       <div class="bar-inner">
-        <a class="home-pill" href="${home}">Trang chủ</a>
+        <div class="account-actions">
+          <button type="button" disabled title="Tính năng chưa khả dụng">Đăng nhập</button>
+          <button type="button" disabled title="Tính năng chưa khả dụng">Đăng ký</button>
+        </div>
         <form class="search" action="${home}#ket-qua" role="search">
           <label class="visually-hidden" for="tu-khoa">Tìm bài viết</label>
           <input type="search" id="tu-khoa" name="q" placeholder="Bạn muốn đi đâu...?" maxlength="120" enterkeyhint="search">
           <button type="submit" aria-label="Tìm kiếm">${glyph('search', root)}</button>
         </form>
         <div class="utilities">
-          <a href="${home}#bai-viet" aria-label="Bài viết" title="Bài viết">${glyph('story', root)}</a>
+          <span class="social-placeholder" role="img" aria-label="Facebook">${glyph('facebook', root)}</span>
           <a href="${home}?chuyen-muc=diem-den#ket-qua" aria-label="Điểm đến" title="Điểm đến">${glyph('pin', root)}</a>
-          <a href="${home}#chuyen-di" aria-label="Gợi ý chuyến đi" title="Gợi ý chuyến đi">${glyph('trip', root)}</a>
+          <a href="tel:+84982222998" aria-label="Gọi hotline" title="Hotline">${glyph('phone', root)}</a>
         </div>
         <a class="wordmark" href="${home}" aria-label="Vietnam Travel, trang chủ">
           <img src="${root}images/wordmark.png" alt="" width="147" height="54">
@@ -165,9 +174,9 @@ function entry(article, kind, root = '') {
     <div class="entry-media">${photo(article.cover, root, widthFor[kind], { eager: kind === 'hero', decorative: true })}</div>
     <div class="entry-text">
       <${heading} class="entry-title">${escape(article.title)}</${heading}>
-      ${kind === 'hero' ? '<p class="feature-category"><strong>Chuyên mục</strong> ' + escape(article.category) + '</p>' : ''}
+      ${kind === 'hero' ? '<p class="feature-category"><strong>Chuyên mục:</strong> ' + escape(article.category) + '</p>' : ''}
       ${showDescription ? '<p class="entry-summary">' + escape(article.summary) + '</p>' : ''}
-      ${kind === 'row' ? '<span class="entry-category">' + glyph('avatar', root) + escape(article.category) + '</span>' : ''}
+      ${['row', 'hero'].includes(kind) ? byline(article, root, 'entry-category') : ''}
     </div>
   </a>`;
 }
@@ -176,6 +185,49 @@ const storyRows = articles.filter(article => article.section === 'stories');
 const trends = articles.filter(article => article.trend).sort((a, b) => a.trend - b.trend);
 const trips = articles.filter(article => article.section === 'trips');
 const sea = { file: 'ha-long-toan-canh.webp', alt: '', width: 1538, height: 1023 };
+const bayTour = bySlug.get('du-lich-ha-long');
+
+function byline(article, root, className) {
+  return article.author ? '<p class="' + className + '">' + glyph('avatar', root) + ' Tác giả: ' + escape(article.author) + '</p>' : '';
+}
+
+function composer(root) {
+  return '<div class="composer">' + glyph('avatar', root) +
+    '<button type="button" disabled title="Tính năng chưa khả dụng">Viết bài, chia sẻ, đặt câu hỏi...</button></div>';
+}
+
+function sidebar(root) {
+  return `<div class="magazine-sidebar">
+    <aside class="trending" id="xu-huong" aria-labelledby="tieu-de-xu-huong">
+      <h2 id="tieu-de-xu-huong">Xu hướng</h2>
+      <div class="trending-list">${trends.map(article => entry(article, 'trend', root)).join('')}</div>
+    </aside>
+    ${entry(bayTour, 'promo', root)}
+  </div>`;
+}
+
+function tripsAndFooter(root) {
+  return `<div class="travel-end">
+    <div class="sea-photo" aria-hidden="true">${photo(sea, root, '100vw', { decorative: true })}</div>
+    <section class="trips layout-wrap" id="chuyen-di" aria-labelledby="tieu-de-chuyen-di">
+      <div class="trip-panel">
+        <h2 id="tieu-de-chuyen-di">Đặt vé ngay!</h2>
+        <div class="trip-grid">${trips.map(article => entry(article, 'trip', root)).join('')}</div>
+      </div>
+    </section>
+    <footer class="editorial-footer layout-wrap">
+      <address>
+        <h2>Tòa soạn Tạp chí VietnamTravel</h2>
+        <p>${glyph('pin', root)} Đ/C: Số 14, ngách 15/105 Thụy Khuê, phường Tây Hồ, Hà Nội.</p>
+        <p>${glyph('phone', root)} <a href="tel:+842462815666">(024) 62815666</a> <a href="tel:+84982222998">Hotline: 098 2222 998</a></p>
+        <p>${glyph('mail', root)} <a href="mailto:toasoan@vntravel.org.vn">toasoan@vntravel.org.vn</a></p>
+        <p>${glyph('globe', root)} <a href="https://vntravel.org.vn/">https://vntravel.org.vn/</a></p>
+      </address>
+      <a href="${root}index.html" aria-label="Vietnam Travel, trang chủ"><img src="${root}images/wordmark.png" alt="" width="147" height="54"></a>
+    </footer>
+  </div>`;
+}
+
 const home = page({
   title: 'Vietnam Travel | Câu chuyện và điểm đến',
   description: 'Câu chuyện về sắc chàm, làng nghề, ẩm thực và những chuyến đi ở Việt Nam.',
@@ -183,23 +235,15 @@ const home = page({
   <div data-home>
     <div class="magazine layout-wrap">
       <div class="feed">
+        ${composer('')}
         <article class="featured">${entry(featured[0], 'hero')}</article>
         <section id="bai-viet" class="story-list" aria-label="Bài viết">
           ${storyRows.map(article => '<article>' + entry(article, 'row') + '</article>').join('')}
         </section>
       </div>
-      <aside class="trending" id="xu-huong" aria-labelledby="tieu-de-xu-huong">
-        <h2 id="tieu-de-xu-huong">Xu hướng</h2>
-        <div class="trending-list">${trends.map(article => entry(article, 'trend')).join('')}</div>
-      </aside>
+      ${sidebar('')}
     </div>
-    <section class="trips" id="chuyen-di" aria-labelledby="tieu-de-chuyen-di">
-      <div class="sea-photo" aria-hidden="true">${photo(sea, '', '100vw', { decorative: true })}</div>
-      <div class="layout-wrap trips-inner">
-        <h2 id="tieu-de-chuyen-di">Gợi ý chuyến đi</h2>
-        <div class="trip-panel">${trips.map(article => entry(article, 'trip')).join('')}</div>
-      </div>
-    </section>
+    ${tripsAndFooter('')}
   </div>
   <section class="results layout-wrap" id="ket-qua" data-results hidden aria-labelledby="results-title">
     <a class="back-link" href="index.html">${glyph('back', '')} Xem tất cả bài viết</a>
@@ -228,29 +272,36 @@ function articlePage(article) {
   const body = article.body.map(block => {
     if (block.p) return '<p>' + escape(block.p) + '</p>';
     if (block.heading) return '<h2>' + escape(block.heading) + '</h2>';
+    if (block.gallery) return '<div class="article-gallery">' + block.gallery.map(image => figure(image, root)).join('') + '</div>';
     return figure(block.image, root);
   }).join('');
   return page({
     root,
     title: article.title + ' | Vietnam Travel',
     description: article.summary,
-    body: `<main id="noi-dung" class="reading layout-wrap">
-      <a class="back-link" href="../index.html#bai-viet">${glyph('back', root)} Tất cả bài viết</a>
+    body: `<main id="noi-dung">
+      <div class="magazine reading layout-wrap">
+      <div class="feed">
+      ${composer(root)}
       <article class="article">
         <header class="article-header">
           <h1>${escape(article.title)}</h1>
-          <p class="article-category">${escape(article.category)}</p>
+          <p class="article-category"><strong>Chuyên mục:</strong> ${escape(article.category)}</p>
           <p class="article-lead">${escape(article.summary)}</p>
-          ${article.author ? '<p class="article-author">' + glyph('avatar', root) + escape(article.author) + '</p>' : ''}
         </header>
         ${figure(article.cover, root, true)}
         <div class="article-body">${body}
+          ${byline(article, root, 'article-author')}
           ${article.sources?.length ? '<div class="article-sources"><h2>Nguồn tham khảo</h2><ul>' +
             article.sources.map(source => '<li><a href="' + escape(source.url) + '">' + escape(source.label) + '</a></li>').join('') + '</ul></div>' : ''}
         </div>
       </article>
       ${article.related?.length ? '<section class="related" aria-labelledby="doc-tiep"><h2 id="doc-tiep">Đọc tiếp</h2><div>' +
         article.related.map(slug => entry(bySlug.get(slug), 'related', root)).join('') + '</div></section>' : ''}
+      </div>
+      ${sidebar(root)}
+      </div>
+      ${tripsAndFooter(root)}
     </main>`,
   });
 }
