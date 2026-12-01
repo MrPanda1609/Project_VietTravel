@@ -514,6 +514,7 @@ h1, h2, h3 {
 .editorial-footer address { font-style: normal; text-shadow: 0 1px 4px var(--navy); }
 .editorial-footer h2 { font-size: clamp(1.1rem, 2vw, 1.85rem); color: inherit; text-transform: uppercase; }
 .editorial-footer p { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.editorial-footer p:first-of-type { display: grid; grid-template-columns: 16px minmax(0, 1fr); align-items: start; }
 .editorial-footer .glyph { width: 16px; height: 16px; }
 .editorial-footer .glyph--pin { width: 16px; height: 16px; clip-path: circle(34%); }
 .editorial-footer a:hover { text-decoration: underline; }

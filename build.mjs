@@ -223,7 +223,7 @@ function tripsAndFooter(root) {
         <p>${glyph('mail', root)} <a href="mailto:toasoan@vntravel.org.vn">toasoan@vntravel.org.vn</a></p>
         <p>${glyph('globe', root)} <a href="https://vntravel.org.vn/">https://vntravel.org.vn/</a></p>
       </address>
-      <a href="${root}index.html" aria-label="Vietnam Travel, trang chủ"><img src="${root}images/wordmark.png" alt="" width="147" height="54"></a>
+      <a href="${root}index.html" aria-label="Vietnam Travel, trang chủ"><img src="${root}images/wordmark-footer.png" alt="" width="1176" height="432" loading="lazy" decoding="async"></a>
     </footer>
   </div>`;
 }
