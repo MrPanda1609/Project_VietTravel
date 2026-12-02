@@ -529,7 +529,7 @@ h1, h2, h3 {
   line-height: 1.38;
 }
 .sample-comment time { display: block; margin-top: 6px; color: var(--indigo); font-size: .66rem; }
-.ad-slot {
+.sidebar-placeholder {
   min-height: clamp(155px, 21.67vw, 296px);
   margin-top: 30px;
   padding: clamp(15px, 1.6vw, 22px) clamp(16px, 1.83vw, 25px);
@@ -708,7 +708,7 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
   .magazine-sidebar { --sidebar-inset: 25px; margin-inline: 13px 11px; }
   .reading .magazine-sidebar { margin-inline: 21px -8px; }
   .reading .trending-list { border-left-color: transparent; }
-  .magazine-sidebar > :is(.entry-link--promo, .sample-comments, .ad-slot) {
+  .magazine-sidebar > :is(.entry-link--promo, .sample-comments, .sidebar-placeholder) {
     margin-inline-start: var(--sidebar-inset);
   }
   .entry-link--promo::before {
@@ -769,7 +769,7 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
   .entry-link--promo .entry-text { padding: 14px; }
   .entry-link--promo .entry-summary { font-size: .78rem; }
   .sample-comments { margin-top: 18px; }
-  .ad-slot { min-height: clamp(112px, 32vw, 155px); margin-top: 18px; }
+  .sidebar-placeholder { min-height: clamp(112px, 32vw, 155px); margin-top: 18px; }
   .sample-comment + .sample-comment { display: none; }
 
   .nav-inner { grid-template-columns: 39px minmax(0, 1fr); min-height: 30px; }

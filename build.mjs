@@ -218,7 +218,7 @@ function sidebar(root) {
         </article>`;
       }).join('')}
     </section>
-    <aside class="ad-slot" id="quang-cao" aria-label="Vị trí quảng cáo">ADS</aside>
+    <aside class="sidebar-placeholder" id="quang-cao" aria-label="Vị trí quảng cáo">ADS</aside>
   </div>`;
 }
 
