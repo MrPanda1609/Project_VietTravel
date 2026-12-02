@@ -762,13 +762,14 @@ figcaption a, .article-sources a { text-decoration: underline; text-underline-of
   .utilities .glyph--pin { width: 27px; height: 27px; }
   .search { border-radius: 6px; }
   .composer { display: none; }
-  .home-read-next, .ad-slot { display: none; }
+  .home-read-next { display: none; }
   .trending:not(:target) { display: none; }
   .trending .entry-summary, .trending .entry-category { display: none; }
   .entry-link--promo { margin: 0; }
   .entry-link--promo .entry-text { padding: 14px; }
   .entry-link--promo .entry-summary { font-size: .78rem; }
   .sample-comments { margin-top: 18px; }
+  .ad-slot { min-height: clamp(112px, 32vw, 155px); margin-top: 18px; }
   .sample-comment + .sample-comment { display: none; }
 
   .nav-inner { grid-template-columns: 39px minmax(0, 1fr); min-height: 30px; }
