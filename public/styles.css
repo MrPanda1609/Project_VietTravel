@@ -511,12 +511,14 @@ h1, h2, h3 {
   line-height: 1.38;
 }
 .sample-comment time { display: block; margin-top: 6px; color: var(--indigo); font-size: .66rem; }
-.ad-slot { position: relative; margin-top: 30px; background: var(--soft-lavender); }
-.ad-slot > img { width: 100%; height: auto; }
-.ad-label, .ad-close { position: absolute; top: 5px; color: var(--navy); background: var(--glass-menu); }
-.ad-label { left: 5px; padding: 3px 7px; font: 700 .69rem/1.4 var(--header-font); }
-.ad-close { right: 5px; display: grid; place-items: center; width: 35px; height: 35px; padding: 0; border: 0; }
-.ad-close:hover { background: var(--white); }
+.ad-slot {
+  min-height: clamp(155px, 21.67vw, 296px);
+  margin-top: 30px;
+  padding: clamp(15px, 1.6vw, 22px) clamp(16px, 1.83vw, 25px);
+  border: 1px solid var(--indigo);
+  color: #3951a3;
+  font: 700 clamp(1.35rem, 2.5vw, 2.15rem)/1.2 var(--header-font);
+}
 
 .travel-end { position: relative; isolation: isolate; margin-top: clamp(52px, 7vw, 100px); }
 .trips { position: relative; max-width: var(--measure); padding-inline: clamp(18px, 3.65vw, 50px); }

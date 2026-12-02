@@ -95,7 +95,6 @@ function glyph(name, root) {
     back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
     facebook: '<path fill="currentColor" stroke="none" d="M14.1 22v-8.8h3l.45-3.45H14.1V7.6c0-1 .28-1.7 1.73-1.7h1.85V2.8a24 24 0 0 0-2.7-.14c-2.68 0-4.51 1.64-4.51 4.65v2.44h-3v3.45h3V22z"/>',
     phone: '<path d="m9 3 2 5-3 2a13 13 0 0 0 6 6l2-3 5 2v3a3 3 0 0 1-3 3A17 17 0 0 1 3 6a3 3 0 0 1 3-3z"/>',
-    close: '<path d="m6 6 12 12M18 6 6 18"/>',
     mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
     globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
   };
@@ -209,7 +208,7 @@ function sidebar(root) {
     </aside>
     ${entry(bayTour, 'promo', root)}
     <section class="sample-comments" aria-labelledby="tieu-de-binh-luan">
-      <h2 id="tieu-de-binh-luan" tabindex="-1">Bình luận</h2>
+      <h2 id="tieu-de-binh-luan">Bình luận</h2>
       ${sampleComments.map(([slug, name, message]) => {
         const article = bySlug.get(slug);
         return `<article class="sample-comment">
@@ -219,11 +218,7 @@ function sidebar(root) {
         </article>`;
       }).join('')}
     </section>
-    <aside class="ad-slot" aria-label="Quảng cáo mẫu">
-      <img src="${root}images/quang-cao-vnpay.webp" width="736" height="736" alt="VNPAY Cả nhà xem phim" loading="lazy" decoding="async">
-      <span class="ad-label">Quảng cáo</span>
-      <button class="ad-close" type="button" aria-label="Đóng quảng cáo" hidden>${glyph('close', root)}</button>
-    </aside>
+    <aside class="ad-slot" aria-label="Vị trí quảng cáo">ADS</aside>
   </div>`;
 }
 
